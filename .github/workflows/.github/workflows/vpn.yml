@@ -1,0 +1,12 @@
+name: VPS Test
+
+on:
+  workflow_dispatch:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Show IP
+        run: curl ifconfig.me
