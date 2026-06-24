@@ -1,4 +1,4 @@
-# name: VPS Test
+# name: .github/workflows/vpn.yml
 
 on:
   workflow_dispatch:
